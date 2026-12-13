@@ -32,14 +32,14 @@ Halo, aku **Yuuki** – seorang passionate developer yang suka bikin tools digit
 ### ✨ GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=TuturuYuuki&show_icons=true&theme=tokyonight&count_private=true&v=1" alt="github stats" width="49%" />
+  <img src="https://github-stats-extended.vercel.app/api?username=TuturuYuuki&show_icons=true&theme=tokyonight&count_private=true&v=1" alt="github stats" width="49%" />
   <img src="https://streak-stats.demolab.com?user=TuturuYuuki&theme=tokyonight" alt="streak stats" width="49%" />
 </p>
 
 ### 🔥 Top Languages
 
 <p align="center">
-  <img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=TuturuYuuki&layout=compact&theme=tokyonight&v=1" alt="top languages" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=TuturuYuuki&layout=compact&theme=tokyonight&v=1" alt="top languages" />
 </p>
 
 ### 🧰 Tech Stack & Tools I Use
