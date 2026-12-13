@@ -83,11 +83,7 @@ Halo, aku **Yuuki** – seorang passionate developer yang suka bikin tools digit
 
 > "Code today, explore tomorrow. And always spend time with Lilith." 
 
-### 🐍 Contribution Snake
 
-<p align="center">
-  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/TuturuYuuki/TuturuYuuki/output/github-contribution-grid-snake-dark.svg" />
-</p>
 
 ---
 
