@@ -83,8 +83,6 @@ Halo, aku **Yuuki** – seorang passionate developer yang suka bikin tools digit
 
 > "Code today, explore tomorrow. And always spend time with Lilith." 
 
-
-
 ---
 
 <h2 align="center">Thanks for visiting my profile! ✨</h2>
@@ -96,4 +94,3 @@ Halo, aku **Yuuki** – seorang passionate developer yang suka bikin tools digit
 <p align="center">
   <img src="./img/lilith.gif" alt="lilith gif" width="100%">
 </p>
-
